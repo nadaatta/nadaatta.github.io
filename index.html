@@ -3,73 +3,180 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nada Atta — Arabic Content Writer &amp; Content Strategist</title>
-<meta name="description" content="Nada Atta is an Arabic content writer and content strategist with six years of experience in SEO articles, travel and real-estate content. Available for remote work from Egypt.">
+<title>Nada Atta — Arabic Content Writer & Content Strategist</title>
+<meta name="description" content="Nada Atta, Arabic content writer and content strategist. SEO articles, travel and real-estate content, content plans, sales pages and Reels scripts. Remote from Egypt.">
 <style>
-  :root { color-scheme: light; }
+  :root {
+    --ink: #22201d;
+    --soft: #5c5751;
+    --line: #e0d8cc;
+    --paper: #fbf7f1;
+    --accent: #8c4a2f;
+  }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
   body {
     margin: 0;
-    background: #fbf9f6;
-    color: #241f1c;
+    background: var(--paper);
+    color: var(--ink);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    font-size: 20px;
+    font-size: 19px;
     line-height: 1.65;
   }
-  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 22px 72px; }
-  header { border-bottom: 2px solid #e6dfd6; padding-bottom: 28px; margin-bottom: 40px; }
-  h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
-  .name-ar { display: inline-block; font-size: 1.35rem; color: #6d625a; margin: 0 0 20px; direction: rtl; unicode-bidi: isolate; }
-  .lede { font-size: 1.2rem; margin: 0; color: #2f2925; }
-  h2 { font-size: 1.35rem; margin: 48px 0 18px; letter-spacing: -0.01em; }
-  .work { list-style: none; padding: 0; margin: 0; }
-  .work li { padding: 22px 0; border-top: 1px solid #e6dfd6; }
-  .work li:last-child { border-bottom: 1px solid #e6dfd6; }
-  .work a { color: #8a4b1f; font-size: 1.1rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; word-break: break-word; }
-  .work a:hover { color: #5e3315; }
-  .what { margin: 8px 0 6px; font-weight: 600; }
-  .did { margin: 0; color: #4a423c; }
-  .note { margin-top: 18px; font-size: 0.95rem; color: #5b524b; }
-  footer { margin-top: 56px; padding-top: 26px; border-top: 2px solid #e6dfd6; }
-  footer p { margin: 0 0 10px; }
-  footer a { color: #8a4b1f; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  .wrap { max-width: 700px; margin: 0 auto; padding: 40px 22px 72px; }
+  header { padding: 16px 0 28px; border-bottom: 1px solid var(--line); }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.35rem;
+    line-height: 1.15;
+    margin: 0 0 6px;
+    letter-spacing: -0.01em;
+  }
+  .ar-name { font-size: 1.15rem; color: var(--soft); margin: 0 0 20px; }
+  .lead { font-size: 1.12rem; margin: 0; }
+  section { padding: 34px 0 4px; }
+  .label {
+    font-size: 0.78rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 14px;
+    font-weight: 700;
+  }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.5rem;
+    line-height: 1.25;
+    margin: 0 0 18px;
+  }
+  h3 { font-size: 1.1rem; margin: 0 0 4px; line-height: 1.35; }
+  p { margin: 0 0 14px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  ul { margin: 0 0 16px; padding-left: 1.15em; }
+  li { margin-bottom: 9px; }
+  .item { padding: 0 0 20px; margin: 0 0 20px; border-bottom: 1px solid var(--line); }
+  .item:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 4px; }
+  .meta { color: var(--soft); font-size: 0.95rem; margin: 0 0 8px; }
+  .note {
+    background: #f3ece1;
+    border-left: 3px solid var(--accent);
+    padding: 14px 16px;
+    font-size: 0.98rem;
+    color: #443f39;
+    margin: 18px 0 0;
+  }
+  .note p:last-child { margin-bottom: 0; }
+  footer { margin-top: 42px; padding-top: 26px; border-top: 1px solid var(--line); }
+  footer a { font-weight: 600; }
+  .fine { color: var(--soft); font-size: 0.92rem; margin-top: 20px; }
   @media (max-width: 420px) {
     body { font-size: 18px; }
-    .wrap { padding: 34px 18px 56px; }
-    h1 { font-size: 1.75rem; }
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.35rem; }
+    .wrap { padding: 26px 18px 56px; }
   }
 </style>
 </head>
 <body>
 <div class="wrap">
+
   <header>
     <h1>Nada Atta</h1>
-    <p class="name-ar">ندى محمد عطا</p>
-    <p class="lede">Arabic content writer and content strategist with six years of experience, writing SEO articles, travel and real-estate content. I work remotely from Egypt.</p>
+    <p class="ar-name">ندى محمد عطا</p>
+    <p class="lead">Arabic content writer and content strategist with six years of experience. I write SEO articles, travel and real-estate content, and I build content plans, sales pages and Reels scripts for businesses. I work remotely from Egypt.</p>
   </header>
 
-  <main>
-    <h2>Selected work</h2>
-    <ul class="work">
-      <li>
-        <a href="https://egypttoursgroup.com/egypt-visa-requirements-for-americans/">Egypt Visa Requirements for Americans: e-Visa, Cost &amp; Entry Rules</a>
-        <p class="what">Long-form travel guide for Egypt Tours Group, written in English for a US audience.</p>
-        <p class="did">I wrote the article and structured it around the questions travellers actually ask before booking: which visa option fits, costs, the step-by-step application, passport rules and common mistakes.</p>
-      </li>
-      <li>
-        <a href="https://egypttoursgroup.com/egypt-with-kids/">Egypt with Kids: The Ultimate Family Travel Guide</a>
-        <p class="what">Family travel guide for Egypt Tours Group, written in English.</p>
-        <p class="did">I wrote the guide and organised it as a practical itinerary: the best places for children, a realistic day-by-day plan, transport and safety notes, family hotels and Nile cruises, and what to pack.</p>
-      </li>
+  <section id="published">
+    <p class="label">Published articles</p>
+    <h2>Travel and tourism writing in English</h2>
+
+    <div class="item">
+      <h3><a href="https://egypttoursgroup.com/egypt-visa-requirements-for-americans/">Egypt Visa Requirements for Americans: e-Visa, Cost &amp; Entry Rules</a></h3>
+      <p class="meta">Egypt Tours Group, long-form SEO guide for a US audience</p>
+      <p>I wrote the article and built it around the questions travellers actually ask before booking: which visa option fits, what it costs, the step-by-step application, passport rules and the mistakes people make at the border.</p>
+    </div>
+
+    <div class="item">
+      <h3><a href="https://egypttoursgroup.com/egypt-with-kids/">Egypt with Kids: The Ultimate Family Travel Guide</a></h3>
+      <p class="meta">Egypt Tours Group, family travel guide</p>
+      <p>I wrote the guide and organised it as a practical plan: the best places for children, a realistic day-by-day itinerary, transport and safety notes, family hotels, Nile cruises and what to pack.</p>
+    </div>
+
+    <div class="note">
+      <p>Both articles are published under Egypt Tours Group's team byline (ETG Team), not a personal byline.</p>
+    </div>
+  </section>
+
+  <section id="real-estate">
+    <p class="label">Real-estate SEO writing</p>
+    <h2>Arabic property articles</h2>
+    <p>Three Arabic SEO articles for a real-estate company, each built around one primary keyword and a clear search intent:</p>
+    <ul>
+      <li>A first-time buyer's guide: what to check before paying a reservation deposit.</li>
+      <li>Choosing the right apartment in New Cairo on a set budget, written for local search.</li>
+      <li>Comparing East Cairo with the North Coast for property investment, as an informative comparison piece.</li>
     </ul>
-    <p class="note">Both pieces are published on egypttoursgroup.com under the site's team byline (ETG Team), not a personal byline.</p>
-  </main>
+    <p class="meta">The company publishes them on its own site, so there is no public link I can point to from here. Full texts are available on request.</p>
+  </section>
+
+  <section id="strategy">
+    <p class="label">Content strategy and plans</p>
+    <h2>Strategy work and content plans</h2>
+
+    <div class="item">
+      <h3>Landscaping company</h3>
+      <p>Audience and buyer-persona analysis for a landscaping service aimed at luxury villa owners and real-estate developers, a social content strategy built on those personas, and sample scripts and marketing posts for each audience.</p>
+    </div>
+
+    <div class="item">
+      <h3>Applied-knowledge community for an education platform</h3>
+      <p>Audience analysis and buyer personas, marketing storytelling, educational and marketing posts, a short Reels script, a direct-sales post and a sales-page sample, all following one content strategy.</p>
+    </div>
+
+    <div class="item">
+      <h3>Self-care product launch</h3>
+      <p>Audience analysis and buyer personas, pain points, competitor and SWOT analysis, educational and marketing content written with the 4Ps and ACCA copywriting frameworks, and a weekly content plan.</p>
+    </div>
+
+    <div class="item">
+      <h3>Business-development training institute</h3>
+      <p>A public-page study of what was bringing the institute leads, split into two audience personas, then introductory and educational posts for each part of their programme.</p>
+    </div>
+  </section>
+
+  <section id="pages">
+    <p class="label">Sales and landing pages</p>
+    <h2>Pages that carry the offer</h2>
+    <ul>
+      <li>A long-form sales page for a train-the-trainer course, built from the title and hook through the problem, the solution story, the offer and the call to action.</li>
+      <li>A landing page for an education platform's mindset programme, from the headline and audience problems down to the booking invitation.</li>
+      <li>Sales-page samples for the community and the self-care product above.</li>
+    </ul>
+  </section>
+
+  <section id="social">
+    <p class="label">Social posts and Reels</p>
+    <h2>Short-form content</h2>
+    <ul>
+      <li>Marketing and educational posts for a business-development programme for business owners and startups.</li>
+      <li>Reels scripts and social copy for a self-care brand, written for the Gulf market.</li>
+      <li>A Reels script for a comedic hotel-review travel brand.</li>
+      <li>Paid posts for a Facebook page that sells books to brides, and content-strategy posts on my own page.</li>
+    </ul>
+  </section>
+
+  <section id="training">
+    <p class="label">Training content</p>
+    <h2>Training packages</h2>
+    <p>Question sets and written material for a training package on personality analysis, written to be delivered in a workshop, not just read.</p>
+  </section>
 
   <footer>
-    <p>Contact</p>
-    <p><a href="https://www.linkedin.com/in/nada-atta-103301219/">LinkedIn</a></p>
+    <p>I can send samples of unpublished work on request: full content plans, buyer personas, sales pages and Reels scripts.</p>
+    <p><a href="https://www.linkedin.com/in/nada-atta-103301219/">Message me on LinkedIn</a></p>
+    <p class="fine">Nada Atta, Arabic content writer and content strategist.</p>
   </footer>
+
 </div>
 </body>
 </html>
