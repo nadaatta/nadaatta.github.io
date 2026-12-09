@@ -2,7 +2,7 @@
 
 One-page portfolio for Nada Atta, Arabic content writer and content strategist.
 
-- `index.html` — the whole site: a single static page, no build step, no external assets.
-- Published with GitHub Pages from the `main` branch root.
-
-Selected work links to published articles on egypttoursgroup.com, where the pieces appear under the site's team byline (ETG Team).
+- Live site: https://nadaatta.github.io/
+- Single file: `index.html` (plain HTML and CSS, no build step)
+- Sections: published travel articles, real-estate SEO writing, content strategy and plans, sales and landing pages, social posts and Reels scripts, training content
+- Contact is the LinkedIn profile only. No email, phone, city or photo on the page.
